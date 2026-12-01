@@ -1,6 +1,4 @@
 # ProyectoUML
-
-# Proyecto-Integrador
 Proyecto integrador<br>
 Dana Paola Chiquito Gallegos<br>
 Abigail Quintana Garcia
