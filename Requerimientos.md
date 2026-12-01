@@ -40,7 +40,7 @@ BusTrack es una aplicación independiente que se apoya en los datos de ubicació
   - Existe un servicio de mapas que permite mostrar la ubicación y las rutas.
   - Las rutas disponibles están registradas y actualizadas en el sistema.
 
-# Requerimientos del sistema
+## 3. Requerimientos del sistema
 
 ## Requerimientos funcionales
 
