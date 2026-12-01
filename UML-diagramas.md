@@ -1,7 +1,7 @@
 # Proyecto-Integrador
-Proyecto integrador<br>
-Dana Paola Chiquito Gallegos<br>
-Abigail Quintana Garcia
-<img width="4470" height="5505" alt="3er_diagrama" src="https://github.com/user-attachments/assets/99f46ac6-b82b-47c9-821a-7017c4927f6b" />
-<img width="6805" height="965" alt="2do_diagrama" src="https://github.com/user-attachments/assets/7a3785a0-ce10-49e9-975d-41198cda5b74" />
-<img width="6015" height="2434" alt="1er_diagrama" src="https://github.com/user-attachments/assets/dac6e079-c4c0-475c-8841-86b3a4b0a317" />
+1. Diagrama de caso de uso
+2. Diagrama de clases
+3. Diagrama de secuencias
+<img width="1734" height="776" alt="Casouso" src="https://github.com/user-attachments/assets/da0debb7-b342-4f98-b10a-49f17583c560" />
+<img width="1764" height="2386" alt="mermaid-diagram (2)" src="https://github.com/user-attachments/assets/bac8d635-dccd-4526-b555-2a6dc3f3103a" />
+<img width="2478" height="2950" alt="mermaid-diagram (3)" src="https://github.com/user-attachments/assets/dbf9e435-52c8-420e-8f0f-85d35fbe501c" />
