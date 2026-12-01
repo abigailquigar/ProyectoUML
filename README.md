@@ -1,3 +1,5 @@
-Dana Paola Chiquiro Gallegos
+Nombre de los Integrantes:
+
+Dana Paola Chiquito Gallegos
 
 Abigaíl Quintana García
